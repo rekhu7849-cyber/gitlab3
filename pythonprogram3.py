@@ -6,4 +6,7 @@ b=6
 c=5
 add=b+c
 print(sum)
-
+d=5
+e=2
+add=d+e
+print(sum)
